@@ -3,7 +3,9 @@
 ## 0.7.1
 
 Fixes for Adobe forms with translations and for the print preview. Checked with abaplint (v750 syntax) and the
-Node tests only: **not tested live yet**.
+Node tests, and tested live on S/4HANA (SAP_BASIS 816): ABAP Unit, ATC, SmartForms and Adobe previews, interface
+update. **Not tested live yet:** read, copy and replace of a form whose original language differs from the logon
+language.
 
 - Adobe forms and interfaces are now always opened in their original language, without language check, also when
   only reading (`Custom_AdobeFormRead`, update of a `ZAI_*` interface). With a logon language other than the
